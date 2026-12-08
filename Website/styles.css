@@ -825,3 +825,13 @@ footer {
   .books-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
   .characters-grid { grid-template-columns: 1fr; }
 }
+
+
+/* MOCKUP: stack inline two-column sections on tablets and phones (fixes sideways scroll) */
+@media (max-width: 900px) {
+  [style*="grid-template-columns:1fr 1fr"] { grid-template-columns: 1fr !important; gap: 2rem !important; }
+}
+
+/* Covers keep their full artwork inside the 2:3 card (no cropped titles or bylines) */
+.book-cover-placeholder img,
+.book-cover-img { object-fit: contain !important; background: #0b0b0b; }

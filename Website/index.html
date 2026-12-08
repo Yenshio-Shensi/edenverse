@@ -47,6 +47,15 @@
     </div>
   </section>
 
+  <!-- MOCKUP: hero photo strip -->
+  <style>
+    .hero{min-height:58vh;}
+    .hero-photo{position:relative;background:#000;border-bottom:1px solid var(--border);}
+    .hero-photo img{display:block;width:100%;height:auto;}
+    .hero-photo::before{content:"";position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(to bottom,#000,rgba(0,0,0,0));pointer-events:none;}
+  </style>
+  <section class="hero-photo"><img src="images/hero-eva-ado-21x9.jpg" alt="Eva and Ado on an ancient fortress terrace at dusk, her emerald light cupped in her hands, his hand on her shoulder" /></section>
+
   <!-- ── FEATURED BOOKS STRIP ── -->
   <section class="featured-strip">
     <div class="container">
@@ -60,9 +69,7 @@
 
         <!-- Book 1 -->
         <div class="book-card">
-          <div class="book-cover-placeholder">
-            <span class="placeholder-label">Cover Art<br/>A Garden Lost</span>
-          </div>
+          <div class="book-cover-placeholder"><img src="images/book-garden-lost.jpg" alt="A Garden Lost cover" loading="lazy" /></div>
           <div class="book-info">
             <p class="book-num">Book One</p>
             <h3>A Garden Lost</h3>
@@ -73,22 +80,18 @@
 
         <!-- Book 2 -->
         <div class="book-card">
-          <div class="book-cover-placeholder">
-            <span class="placeholder-label">Cover Art<br/>Gaia Project</span>
-          </div>
+          <div class="book-cover-placeholder"><img src="images/book-gaia-project.jpg" alt="The Gaia Project cover" loading="lazy" style="object-fit:contain;background:#000;" /></div>
           <div class="book-info">
             <p class="book-num">Book Two</p>
             <h3>Gaia Project</h3>
             <p>The Foundation's most classified operation is activated. Eva and Ado must navigate fractured alliances, ancient enemies, and a weapon that could unmake the planet.</p>
-            <a href="https://www.amazon.com" target="_blank" rel="noopener" class="btn btn-primary">Buy on Amazon</a>
+            <a href="https://www.amazon.com/gp/product/B0FP3TJRMF" target="_blank" rel="noopener" class="btn btn-primary">Buy on Amazon</a>
           </div>
         </div>
 
         <!-- Anthology -->
         <div class="book-card">
-          <div class="book-cover-placeholder">
-            <span class="placeholder-label">Cover Art<br/>The Travelers</span>
-          </div>
+          <div class="book-cover-placeholder"><img src="images/book-travelers.jpg" alt="The Travelers cover" loading="lazy" /></div>
           <div class="book-info">
             <p class="book-num">Anthology</p>
             <h3>The Travelers</h3>
@@ -99,9 +102,7 @@
 
         <!-- Book 3 -->
         <div class="book-card">
-          <div class="book-cover-placeholder">
-            <span class="placeholder-label">Cover Art<br/>The Host, Part 1</span>
-          </div>
+          <div class="book-cover-placeholder"><img src="images/book-host-part1.jpg" alt="The Host, Part 1 cover" loading="lazy" /></div>
           <div class="book-info">
             <p class="book-num">Book Three, Part One</p>
             <h3>The Host, Part 1</h3>
@@ -112,9 +113,7 @@
 
         <!-- Prequel -->
         <div class="book-card">
-          <div class="book-cover-placeholder">
-            <span class="placeholder-label">Cover Art<br/>Eva and Ado: The Beginning</span>
-          </div>
+          <div class="book-cover-placeholder"><img src="images/book-beginning.jpg" alt="Eva and Ado: The Beginning cover" loading="lazy" /></div>
           <div class="book-info">
             <p class="book-num">Prequel</p>
             <h3>Eva and Ado: The Beginning</h3>
@@ -255,13 +254,13 @@
 
         <div class="char-card">
           <div class="char-portrait" style="position:relative;">
-            <img src="images/char-gabriel.png" alt="Gabriel Echevarra Castillo" style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
+            <img src="images/char-mia.jpeg" alt="Mia O'Shea" style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
             <span class="char-affiliation">Field Team</span>
           </div>
           <div class="char-info">
-            <h3>Gabriel</h3>
-            <p class="char-title">Echevarra Castillo</p>
-            <p class="char-bio" style="font-size:0.82rem;">Tactical force with a complicated past and unbreakable resolve.</p>
+            <h3>Mia O'Shea</h3>
+            <p class="char-title">Foundation Operative</p>
+            <p class="char-bio" style="font-size:0.82rem;">Keeps the machinery running at Foundation HQ. Quick-witted and difficult to fool.</p>
           </div>
         </div>
 
