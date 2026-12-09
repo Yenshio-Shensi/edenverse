@@ -115,6 +115,16 @@
       text-align: center;
       margin-top: 4rem;
     }
+    .blog-featured { display:flex; gap:2rem; align-items:flex-start; }
+    .blog-featured-cover { flex:0 0 auto; display:block; }
+    .blog-featured-cover img { width:200px; height:auto; display:block; border:1px solid var(--gold-dark); box-shadow:0 4px 18px rgba(0,0,0,0.5); }
+    .blog-featured-body { min-width:0; flex:1; }
+    .post-thumb { margin:-0.2rem 0 1rem; border:1px solid var(--border); overflow:hidden; aspect-ratio:16/9; }
+    .post-thumb img { width:100%; height:100%; object-fit:cover; object-position:center 25%; display:block; }
+    .post-card .post-date { flex: 0 0 auto; }
+    .post-thumb img[src*="gaia"] { object-position: center 4%; }
+    .post-thumb img[src*="factions"] { object-position: center 40%; }
+    @media (max-width:700px){ .blog-featured{flex-direction:column;} .blog-featured-cover img{width:150px;} }
   </style>
 </head>
 <body>
@@ -155,6 +165,8 @@
 
       <!-- FEATURED POST -->
       <div class="blog-featured reveal">
+        <a href="books.html" class="blog-featured-cover"><img src="images/book-host-part1.jpg" alt="The Host, Part 1 cover: a woman in a white satin wrap rests her hand on the bare chest of a man with a wound, against a purple wall of glowing runes" loading="lazy" /></a>
+        <div class="blog-featured-body">
         <p class="blog-featured-label">★ Featured Announcement</p>
         <span class="blog-category-label cat-release">Book Three, Part One — Released</span>
         <h2>The Host, Part 1 Is Now Available</h2>
@@ -166,6 +178,7 @@
         <p style="color:var(--text-muted);font-size:0.97rem;line-height:1.8;margin-bottom:1.5rem;"><em>The Host, Part 1</em> opens on May 12, 2031, at La Seine Musicale in Paris, and within its first pages, the rules of the series change. A Temple Corp ambush. A Necroshot wound on Ado's left shoulder that does not fully heal. A global $50,000,000 bounty on the Foundation's core team. From the opening chapter, <em>The Host</em> makes clear that what worked before is no longer guaranteed to work again.</p>
         <p style="color:var(--text-muted);font-size:0.97rem;line-height:1.8;margin-bottom:1.5rem;">The Black House's six factions are fully coordinated for the first time. The Transposition Ritual, the Chairman's plan to bring Akirl into the physical world, is not coming. It has already begun. Part 1 is available now on Amazon in Kindle and paperback. Part 2 continues the story and is in active development.</p>
         <a href="books.html" class="btn btn-primary">Get The Host, Part 1</a>
+        </div>
       </div>
 
       <!-- POST GRID -->
@@ -173,6 +186,7 @@
 
         <!-- POST 1 -->
         <div class="post-card">
+          <div class="post-thumb"><img src="images/book-gaia-project.jpg" alt="The Gaia Project cover: a bearded man and a woman with long braids, both with glowing golden eyes and runes on their skin, in black Foundation tactical gear, a sword hilt rising behind them" loading="lazy" /></div>
           <span class="blog-category-label cat-release">Release</span>
           <p class="post-date">2024</p>
           <h3>Gaia Project Now Available on Amazon KDP</h3>
@@ -182,6 +196,7 @@
 
         <!-- POST 2 -->
         <div class="post-card">
+          <div class="post-thumb"><img src="images/book-travelers.jpg" alt="The Travelers cover: two misty silhouettes walking hand in hand along a cracked road through fog, with ghostly clock faces behind them" loading="lazy" /></div>
           <span class="blog-category-label cat-release">Release</span>
           <p class="post-date">2023</p>
           <h3>The Travelers: "The Script Never Changes"</h3>
@@ -191,6 +206,7 @@
 
         <!-- POST 3 -->
         <div class="post-card">
+          <div class="post-thumb"><img src="images/lore-black-house-factions.jpg" alt="The Black House emblem beside the emblems of its six factions" loading="lazy" /></div>
           <span class="blog-category-label cat-lore">Lore</span>
           <p class="post-date">Ongoing</p>
           <h3>The Black House: Six Factions, One Chairman</h3>
