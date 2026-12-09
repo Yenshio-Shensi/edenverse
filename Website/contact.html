@@ -196,84 +196,19 @@
         <!-- FORM -->
         <div class="contact-form-block">
           <h2>Get in Touch</h2>
-          <p class="form-note">Use this form to sign up for the newsletter, ask a question, or send a message. All fields marked * are required.</p>
+          <p class="form-note">Subscribe for release news and Part 2 updates, or write to the author directly.</p>
 
-          <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="sidebar-card" style="margin-bottom:1.5rem;">
+            <h4>Newsletter &amp; Updates</h4>
+            <p>Release announcements, development updates on The Host, lore deep dives, and first access to new content. Delivered through Substack. Sign up there to be notified the moment The Host, Part 2 publishes.</p>
+            <a href="https://substack.com/@yenshio" target="_blank" rel="noopener" class="btn btn-primary" style="display:inline-flex;margin-top:0.5rem;">Subscribe on Substack</a>
+          </div>
 
-            <div class="form-row">
-              <div class="form-group">
-                <label for="firstName">First Name *</label>
-                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
-              </div>
-              <div class="form-group">
-                <label for="lastName">Last Name</label>
-                <input type="text" id="lastName" name="lastName" placeholder="Your last name" />
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email Address *</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required />
-            </div>
-
-            <div class="form-group">
-              <label>Reason for Contact</label>
-              <div class="radio-group">
-                <label class="radio-option">
-                  <input type="radio" name="reason" value="newsletter" checked />
-                  <label>Newsletter signup — release updates &amp; news</label>
-                </label>
-                <label class="radio-option">
-                  <input type="radio" name="reason" value="notify-book3" />
-                  <label>Notify me when The Host, Part 2 releases</label>
-                </label>
-                <label class="radio-option">
-                  <input type="radio" name="reason" value="general" />
-                  <label>General message to the author</label>
-                </label>
-                <label class="radio-option">
-                  <input type="radio" name="reason" value="press" />
-                  <label>Press / media inquiry</label>
-                </label>
-              </div>
-            </div>
-
-            <div class="form-group" id="messageGroup">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" placeholder="Your message (optional for newsletter signup)..."></textarea>
-            </div>
-
-            <div class="form-group">
-              <label>Newsletter Preferences</label>
-              <div class="radio-group" style="gap:0.7rem;">
-                <div class="checkbox-option">
-                  <input type="checkbox" id="pref-releases" name="pref_releases" checked />
-                  <label for="pref-releases">Book release announcements</label>
-                </div>
-                <div class="checkbox-option">
-                  <input type="checkbox" id="pref-development" name="pref_development" checked />
-                  <label for="pref-development">Development updates (The Host)</label>
-                </div>
-                <div class="checkbox-option">
-                  <input type="checkbox" id="pref-lore" name="pref_lore" />
-                  <label for="pref-lore">Lore deep dives &amp; world-building posts</label>
-                </div>
-                <div class="checkbox-option">
-                  <input type="checkbox" id="pref-events" name="pref_events" />
-                  <label for="pref-events">Events, promotions &amp; limited offers</label>
-                </div>
-              </div>
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
-              Send Message / Subscribe
-            </button>
-
-            <div class="success-msg" id="successMsg">
-              ✓ &nbsp; Message received. You'll hear from the EPF Verse soon.
-            </div>
-
-          </form>
+          <div class="sidebar-card">
+            <h4>Write to the Author</h4>
+            <p>Questions, messages, and press or media inquiries go to the address below.</p>
+            <p style="margin-top:0.6rem;"><a href="mailto:TG.BrownEPF@pm.me" style="color:var(--gold);word-break:break-all;">TG.BrownEPF@pm.me</a></p>
+          </div>
         </div>
 
         <!-- SIDEBAR -->
@@ -293,13 +228,13 @@
 
           <div class="sidebar-card">
             <h4>About the Author</h4>
-            <p>Learn more about Yenshio (Terrence Brown) — the author, the process, and the EPF Verse.</p>
+            <p>Learn more about T.G. Brown (Yenshio) — the author, the process, and the EPF Verse.</p>
             <a href="author.html">Author Page →</a>
           </div>
 
           <div class="sidebar-card" style="border-top:2px solid var(--red);">
             <h4>The Host, Part 2</h4>
-            <p>Part 1 is available now. Part 2 is currently in active development, sign up above to be notified the moment it publishes.</p>
+            <p>Part 1 is available now. Part 2 is currently in active development, subscribe above to be notified the moment it publishes.</p>
             <a href="books.html#book3">Learn More →</a>
           </div>
 
@@ -342,14 +277,6 @@
       entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
     }, { threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    function handleSubmit(e) {
-      e.preventDefault();
-      const msg = document.getElementById('successMsg');
-      msg.style.display = 'block';
-      document.getElementById('contactForm').querySelectorAll('input, textarea, button[type=submit]').forEach(el => el.disabled = true);
-      setTimeout(() => msg.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
-    }
   </script>
 </body>
 </html>
