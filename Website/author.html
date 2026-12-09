@@ -146,6 +146,9 @@
       .author-photo-frame { max-width: 260px; margin: 0 auto 1.5rem; }
       .author-social-links { flex-direction: row; flex-wrap: wrap; }
     }
+    .author-photo-frame { aspect-ratio: auto; padding: 0 0 1.25rem; justify-content: flex-start; }
+    .author-photo { display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border-bottom:1px solid var(--gold-dark); }
+    .author-photo-frame .author-name-block { margin-top: 1.1rem; }
   </style>
 </head>
 <body>
@@ -187,7 +190,7 @@
         <!-- SIDEBAR -->
         <div class="author-photo-block">
           <div class="author-photo-frame">
-            <span class="author-initial">TG</span>
+            <img class="author-photo" src="images/author-tg-brown.jpg" alt="Portrait of author T.G. Brown, a bald man in a navy polo with arms crossed, looking at the camera" width="300" height="300" />
             <div class="author-name-block">
               <p class="author-pen-name">T.G. Brown</p>
               <p class="author-real-name">Terrence Brown</p>
